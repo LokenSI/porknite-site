@@ -118,7 +118,7 @@ strong {
   filter: drop-shadow(0 1.2vw .8vw #26547640);
 }
 .star img:not(:first-of-type) { position: absolute; width: 26%; pointer-events: none }
-.sausage { right: 79%; top: -8%; transform: rotate(27deg) }
+.sausage { right: -1%; top: -6%; transform: rotate(-39deg) }
 .star img.corn { right: 99%; top: 72%; width: 21%; transform: rotate(-24deg) }
 .down {
   display: block;
@@ -270,8 +270,7 @@ footer img { width: 11em; margin: 0 auto .8em }
   .copy p { font-size: clamp(1.24rem, 2.8svh, 1.75rem); margin: .5em 0 }
   strong { font-size: clamp(1.13rem, min(3svh, 5.45vw), 1.65rem) }
   .star { width: 85%; margin-top: min(2.5vw, max(0px, 100svh - 165vw)) }
-  .star .trail { display: none }
-  .star img.sausage { right: 88%; top: 2%; transform: rotate(40deg) }
+  .star img.sausage { right: -5%; top: -3%; transform: rotate(-39deg) }
   .star img.corn { right: 88%; top: 71%; width: 22%; transform: rotate(-32deg) }
   .fields img:first-child { height: 83%; bottom: 0; width: 100% }
   .fields { height: 64% }
