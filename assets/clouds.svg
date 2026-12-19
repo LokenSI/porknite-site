@@ -1,0 +1,17 @@
+<svg viewBox="0 0 1600 590" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="mist" x2="0" y2="1"><stop stop-color="#fffff4"/><stop offset="1" stop-color="#effeff" stop-opacity=".15"/></linearGradient>
+    <linearGradient id="ridge" x2="0" y2="1"><stop stop-color="#56bfad"/><stop offset=".7" stop-color="#98e578"/></linearGradient>
+    <path id="cloud" d="M0 106Q30 79 86 76Q112 23 164 49Q205 -39 285 2Q323 14 334 68Q376 45 396 81Q433 71 497 106Z"/>
+  </defs>
+  <g fill="url(#mist)">
+    <use href="#cloud" transform="translate(-202 99) scale(.78)"/>
+    <use href="#cloud" transform="translate(1360 25) scale(.8)"/>
+    <use href="#cloud" transform="translate(696 187) scale(.69)"/>
+    <use href="#cloud" transform="translate(-389 306) scale(2)"/>
+    <use href="#cloud" transform="translate(617 343) scale(1.25)"/>
+    <use href="#cloud" transform="translate(1100 238) scale(2)"/>
+  </g>
+  <path fill="url(#ridge)" d="M0 395Q192 363 484 511Q785 328 1114 480Q1387 332 1600 389V590H0Z"/>
+  <path fill="#91db52" d="M0 408Q201 385 483 525Q894 459 1104 533Q1498 395 1600 433V590H0Z"/>
+</svg>
